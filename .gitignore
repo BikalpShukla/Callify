@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+
+# audio files
+audio/*.wav
+audio/*.mp3
+
+# models (if large)
+models/
+
+# data (if large)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
