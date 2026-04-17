@@ -6,7 +6,7 @@ from alerts.notifier import show_alert, reset_alert_state
 class LiveDashboard:
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("VANI AI - Live Scam Call Intelligence Dashboard")
+        self.root.title("Callify - Live Scam Call Intelligence Dashboard")
         self.root.geometry("1400x880")
         self.root.configure(bg="#07111F")
         self.root.minsize(1250, 780)
@@ -137,7 +137,7 @@ class LiveDashboard:
 
         self.title_label = tk.Label(
             header_left,
-            text="VANI AI",
+            text="Callify Dashboard",
             font=("Arial", 30, "bold"),
             bg=self.bg_header,
             fg=self.accent
